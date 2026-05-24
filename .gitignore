@@ -1,0 +1,25 @@
+# Raw data — download from Kaggle separately, too large for git
+*.csv
+*.zip
+archive*/
+
+# Generated artifacts
+feature_importance.png
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Private — kişisel çalışma notları, public olmaz
+notes/
+
